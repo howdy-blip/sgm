@@ -362,6 +362,10 @@ const COMPS = [
   { name: "Adelaide Youth Cup", code: "AYC", tags: ["football"], dates: ["April 16 - 18", "December 10 - 12"], length: "3 days", ages: "Junior, Youth", colours: [["Black","#000000"],["Red","#E21936"],["Yellow","#FFD200"],["Navy","#0B2C5C"]] },
   { name: "Junior Champions League", code: "JCL", tags: ["football"], dates: ["April 24 - September 4"], length: "4 months", ages: "Junior, Youth",
     logo: "1BL-yqFyPZOwvCJRExZmOTaIRKkeMS7QG", logoBg: "#000000", pack: DRIVE("1FTIHlVO04d1fjyZevs-1x-q7H7NLXgEf"), colours: [["Teal","#01F0D2"],["Black","#000000"],["White","#FFFFFF"]] },
+  { name: "LALIGA Youth Tournament", code: "LYT", tags: ["football","nz"], location: "AUS & NZ", alias: "La Liga LALIGA Youth Cup Australia Auckland Brisbane Melbourne Sydney Trans-Tasman Finals",
+    dates: ["Auckland: June 5 - 7", "Brisbane: June 29 - July 2", "Melbourne: July 6 - 9", "Sydney: July 13 - 16", "Finals: September 29 - October 1"], length: "3 to 4 days per city", ages: "U10 & U12 boys and girls",
+    colours: [["Main blue","#00ABE8"],["Secondary blue","#0075BE"],["Yellow","#FFEA00"],["White","#FFFFFF"]],
+    fonts: "LALIGA Headline Wide Bold and Wide Regular (full family in the font pack)" },
   { name: "Auckland Champions Cup", code: "ACC", tags: ["football","nz"], dates: ["September 24 - 26"], length: "3 days", ages: "Junior, Youth", location: "NZ",
     logo: "1T1Gx0_14hnfrBnS__WxWCJkacW07-R6R", pack: DRIVE("1UI1Nn_u3GUPegjiGAep2Y1n07s27TO2Z"), colours: [["Blue","#212196"],["Yellow","#DDB838"]] },
   { name: "Ballarat Girls Cup", code: "BGC", tags: ["football"], dates: ["October 1 - 3"], length: "3 days", ages: "Junior, Youth, Adult",
@@ -373,9 +377,6 @@ const COMPS = [
     logo: "1updwTcw0y1Mwj48oPFaDXyzsVd3Xuw-d", pack: DRIVE("1WxvonOSsELSxr915oiJx7oi6pcP1Bmdu"), colours: [["Navy","#1D2739"],["Red","#DA2421"]] },
   { name: "Vic Futsal Cup", code: "VFC", tags: ["futsal"], dates: ["December 10 - 12"], length: "3 days", ages: "Junior, Youth, Adult", colours: [["Yellow","#FAD200"],["Sky Blue","#01AFFF"],["Blue","#265CD2"],["Orange","#FD3704"],["Green","#91BD02"],["Black","#000000"]] },
   { name: "Central Coast Cup", code: "CCC", tags: ["football"], dates: ["December 10 - 12"], length: "2 days", ages: "Junior, Youth", colours: [["Charcoal","#323232"],["Gold","#CBAF84"],["White","#FFFFFF"]] },
-  { name: "LALIGA Youth Tournament", code: "LYT", tags: ["football"], dates: ["Dates TBC"], alias: "La Liga LALIGA Youth Tournament",
-    colours: [["Main blue","#00ABE8"],["Secondary blue","#0075BE"],["Yellow","#FFEA00"],["White","#FFFFFF"]],
-    fonts: "LALIGA Headline Wide Bold and Wide Regular (licensed typefaces, so not hosted here; ask the marketing team for the font files)" },
 
   /* Not on the current calendar, but branded */
   { name: "Football Fiesta", code: "FF", logoBg: "#12161f", tags: ["football"], group: "other", dates: ["Dates TBC"],
@@ -513,6 +514,9 @@ const MATCHDAY = {
     { label: "Teardrop flag", url: "/branding/files/vfc/VFC-Teardrop-Flag.pdf", note: "PDF" },
     { label: "Pitch a frame", url: "https://canva.link/vz7lmhhb43g9cgk", note: "Canva" }
   ],
+  LYT: [
+    { label: "Backdrop (300 x 200cm)", url: "/branding/files/lyt/LALIGA-Backdrop-300x200cm.ai", note: "AI" }
+  ],
   SCI: [
     { label: "Rectangle flag (jumbo)", url: "https://drive.google.com/file/d/1ymURNxWHqb5Y7p02b5nKFELrwOwjoHVR/view", note: "PDF" }
   ],
@@ -521,7 +525,9 @@ const MATCHDAY = {
 /* ---------- Brand guidelines & resources (shown above matchday branding) ---------- */
 const RESOURCES = {
   LYT: [
-    { label: "Brand guidelines", url: "/branding/files/lyt/LALIGA-Youth-Tournament-Brand-Guidelines.pdf", note: "PDF" }
+    { label: "Brand guidelines", url: "/branding/files/lyt/LALIGA-Youth-Tournament-Brand-Guidelines.pdf", note: "PDF" },
+    { label: "Font pack", url: "/branding/files/lyt/LALIGA-Fonts.zip", note: "ZIP" },
+    { label: "Tournament website", url: "https://laligayouthcupaustralia.cupmanager.net/", note: "Web" }
   ]
 };
 
